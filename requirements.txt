@@ -1,0 +1,4 @@
+plotly
+numpy
+plotly[express]
+pandas
